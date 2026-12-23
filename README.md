@@ -1,20 +1,59 @@
-# EmoPet - Bio-Interactive Companion System
+# EmoPet
 
-Strategic product blueprints and system requirements for an emotional AI companion system.
+A digital pet that remembers your day and reacts to your mood.
 
-# Overview
-This folder contains the system specifications and product design proposals for `EmoPet` (an emotional AI companion). It maps out hardware requirements, user interaction flows, and AI behaviors, bridging the gap between product strategy and engineering execution.
+<!-- demo:start -->
+[![Watch the demo of EmoPet](https://sreechakra180.github.io/project-videos/emopet/thumb.jpg)](https://sreechakra180.github.io/project-videos/emopet/)
 
-# Core Highlights
-* **System Requirements**: Outlines sensor arrays, feedback actuators, and AI processing parameters.
-* **UX Interaction Flows**: Details how the companion responds to user inputs.
-* **Product Roadmaps**: Strategic plans for development phases.
+**[Watch the video](https://sreechakra180.github.io/project-videos/emopet/)** (2:38, AI voice) · **[MP4 file](https://sreechakra180.github.io/project-videos/emopet/video.mp4)** · [Architecture](./ARCHITECTURE.md) · [Narration script](./DEMO_SCRIPT.md)
 
-# Tech Stack & Rationale
-* **Product Strategy** -> Translating AI behaviors into hardware and software requirements.
+**Status:** Completed as a document - nothing built
+<!-- demo:end -->
 
-# Future Expansion
-* **Hardware Prototyping**: Build the initial sensor interface using Raspberry Pi and Python.
+## The problem
 
-# Developer Notes
-This project analyzes interactive product designs, focusing on defining clear system requirements before physical prototyping.
+Many people feel alone, and most apps do not remember how they felt yesterday.
+
+## What it does
+
+- A pet that grows with you
+- Memory of shared moments
+- Gentle daily check-in
+- Plan in three phases
+
+## How it works
+
+```mermaid
+flowchart LR
+    n00["You<br/>Mood and moments"]
+    n10["Pet memory<br/>What mattered"]
+    n20["Reaction<br/>Comfort or play"]
+    n30["Growth<br/>Baby to elder"]
+    n00 --> n10
+    n10 --> n20
+    n20 --> n30
+```
+
+| Part | Where | What it does |
+|---|---|---|
+| Concept | `EmoPet.pdf` | Six-page product design |
+
+## Design decisions
+
+- Memory first, because it makes the pet personal
+
+## Run it
+
+```
+Open EmoPet.pdf
+```
+
+## Built with
+
+Product design document
+
+## Known limits
+
+- No code in this folder
+- The document mentions beta users, but the folder holds no data that shows them
+- Not a replacement for medical help
