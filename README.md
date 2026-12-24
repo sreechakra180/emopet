@@ -5,7 +5,7 @@ A digital pet that remembers your day and reacts to your mood.
 <!-- demo:start -->
 [![Watch the demo of EmoPet](https://sreechakra180.github.io/project-videos/emopet/thumb.jpg)](https://sreechakra180.github.io/project-videos/emopet/)
 
-**[Watch the video](https://sreechakra180.github.io/project-videos/emopet/)** (2:38, AI voice) · **[MP4 file](https://sreechakra180.github.io/project-videos/emopet/video.mp4)** · [Architecture](./ARCHITECTURE.md) · [Narration script](./DEMO_SCRIPT.md)
+**[Watch the video](https://sreechakra180.github.io/project-videos/emopet/)** (2:49, AI voice) · **[MP4 file](https://sreechakra180.github.io/project-videos/emopet/video.mp4)** · [Architecture](./ARCHITECTURE.md) · [Narration script](./DEMO_SCRIPT.md)
 
 **Status:** Completed as a document - nothing built
 <!-- demo:end -->
